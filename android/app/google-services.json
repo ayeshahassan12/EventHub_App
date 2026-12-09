@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "552785221225",
+    "project_id": "eventhub-c5df3",
+    "storage_bucket": "eventhub-c5df3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552785221225:android:3d43ed5034f1a5afcb34f8",
+        "android_client_info": {
+          "package_name": "com.eventhub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5N9uWNxbBxNC1vb9pnx1qs0jg2RzxxDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552785221225:android:617d34f65c738fe8cb34f8",
+        "android_client_info": {
+          "package_name": "com.eventhub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5N9uWNxbBxNC1vb9pnx1qs0jg2RzxxDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
